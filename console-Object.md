@@ -1,3 +1,5 @@
+출처: [데드파이어: 자바스크립트 console 객체](http://www.deadfire.net/jscript/projscript003.html)
+
 * console 객체는 현재 ECMAScript 표준에 속한 부분은 아니지만, 사실상 표준으로서 모든 브라우저들이 이를 구현하고 있음
 
 1. console.log()
@@ -28,5 +30,3 @@
 
 9. console.trace()
     - 스택의 함수 호출정보를 출력해주는 기능
-
-[데드파이어: 자바스크립트 console 객체](http://www.deadfire.net/jscript/projscript003.html)
