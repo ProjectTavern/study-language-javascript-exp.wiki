@@ -1,4 +1,6 @@
-출처: [데드파이어: 자바스크립트 console 객체](http://www.deadfire.net/jscript/projscript003.html)
+참고: [데드파이어: 자바스크립트 console 객체](http://www.deadfire.net/jscript/projscript003.html)
+
+<hr>
 
 * console 객체는 현재 ECMAScript 표준에 속한 부분은 아니지만, 사실상 표준으로서 모든 브라우저들이 이를 구현하고 있음
 
