@@ -28,3 +28,5 @@
 
 9. console.trace()
     - 스택의 함수 호출정보를 출력해주는 기능
+
+[데드파이어: 자바스크립트 console 객체](http://www.deadfire.net/jscript/projscript003.html)
