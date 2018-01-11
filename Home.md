@@ -24,6 +24,7 @@ if(x !=null)
 * 전역 변수를 피해야 합니다.
 
 <h1>Allman Style<h1>
+
 ~~~javascript
 function foo(a, b)
 {
@@ -38,6 +39,7 @@ function foo(a, b)
 }
 ~~~
 <h1>One True Brace Style : 1TBS</h1>
+
 ~~~javascript
 function foo(a, b, c) {
     if (a) {
