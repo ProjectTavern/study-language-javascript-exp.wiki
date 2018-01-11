@@ -49,3 +49,10 @@ function foo(a, b, c) {
     }
 }
 ~~~
+
+{} == Object.prototype
+<br>
+[] == Array.prototype
+
+ECMAScript5: 마지막 쉼표
+ECMAScript5: 예약어
