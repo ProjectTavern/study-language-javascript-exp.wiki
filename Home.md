@@ -22,3 +22,28 @@ if(x !=null)
 * 들여쓰기는 공백이나 탭 중 하나만 쓰십시오.
 * 자바스크립트에서는 문자열 리터럴에 작은 따옴표나 큰 따옴표를 모두 쓸 수 있지만, 작은 따옴표가 더 많이 쓰입니다.
 * 전역 변수를 피해야 합니다.
+
+<h1>Allman Style<h1>
+~~~javascript
+function foo(a, b)
+{
+    if (a)
+    {
+        somefunc();
+    }
+    else
+    {
+        nofunc();
+    }
+}
+~~~
+<h1>One True Brace Style : 1TBS</h1>
+~~~javascript
+function foo(a, b, c) {
+    if (a) {
+        somefunc();
+    } else {
+        nofunc();
+    }
+}
+~~~
