@@ -1,11 +1,9 @@
 [MEDIUM](https://medium.com/korbit-engineering/let%EA%B3%BC-const%EB%8A%94-%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85-%EB%90%A0%EA%B9%8C-72fcf2fac365)<br>
 [Temporal Dead Zone](http://jsrocks.org/2015/01/temporal-dead-zone-tdz-demystified)
 
-이해에 필요한 용어: var, let, const, hoisting, TDZ
+이해에 필요한 용어: var, let, const, [Hoisting](호이스팅-Hoisting), TDZ
 
 이 글을 보기 전에 우선하여 var, let, const에 대한 개념적인 이해와 차이점을 알 필요가 있다.
-
-우선 이해를 하고 있다는 전제하에 이야기를 시작해본다.
 
 let과 const는 레퍼런스 오류를 발생시키므로 얼핏보기에는 호이스팅을 하지 않는다는 착각을 불러일으킬 수 있다.
 
