@@ -10,6 +10,7 @@
 
 [자바스크립트, 이기는 스타일](http://seravo.fi/2013/javascript-the-winning-style)
 
+[자바스크립트의 작동원리(https://joshua1988.github.io/web-development/translation/javascript/how-js-works-inside-engine/)
 
 * 엄격한 모드를 쓰십시오. 엄격한 모드는 자바스크립트를 더욱 명확하게 해줍니다.
 * 항상 세미콜론을 써서 자동 세미콜론 삽입의 함정을 피해야합니다.
